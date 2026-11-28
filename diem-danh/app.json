@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "Điểm Danh Thảo Điền",
+    "slug": "diem-danh",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "bundleIdentifier": "com.tencongty.diemdanh",
+      "buildNumber": "1",
+      "supportsTablet": false,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Ứng dụng dùng vị trí của bạn để xác nhận bạn đang có mặt tại khu vực làm việc Thảo Điền trong ca làm và chia sẻ cho quản lý.",
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "com.tencongty.diemdanh",
+      "permissions": ["ACCESS_FINE_LOCATION", "ACCESS_COARSE_LOCATION"],
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Ứng dụng dùng vị trí của bạn để xác nhận bạn đang có mặt tại khu vực làm việc Thảo Điền trong ca làm và chia sẻ cho quản lý."
+        }
+      ]
+    ]
+  }
+}
